@@ -3,7 +3,7 @@
 Android app that logs in to the Pulchowk Campus Wi-Fi by itself. Made by a student, not by the college.
 
 ## Install
-1. Download `college-wifi-1.6.apk` from [Releases](../../releases/latest).
+1. Download `college-wifi-1.6.1.apk` from [Releases](../../releases/latest).
 2. Open it and allow installing from this source. Play Protect may warn, because the app is not from the Play Store.
 3. Add your own college username and password.
 4. On college Wi-Fi, tap "Yes, trust it", then "Trust it". Do this only on the real college Wi-Fi: your password goes to that server.
