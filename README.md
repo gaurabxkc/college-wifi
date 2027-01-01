@@ -5,7 +5,7 @@
 Android app that logs in to the Pulchowk Campus Wi-Fi by itself. Made by a student, not by the college.
 
 ## How to use it
-[![Watch the tutorial](tutorial.jpg)](tutorial.mp4)
+https://github.com/user-attachments/assets/a71071c0-6af9-462e-8ea4-16a1c5bb5eb3
 
 ## Two versions
 | | Full | Zen |
